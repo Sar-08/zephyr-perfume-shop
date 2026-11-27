@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Zephyr</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+  <div id="site-header"></div>
+
+  <main class="shop">
+    <div class="shop__head">
+      <h1 id="shop-title">All Fragrances</h1>
+      <p class="shop__count" id="shop-count" aria-live="polite"></p>
+    </div>
+
+    <div class="shop__controls">
+      <nav class="filter-tabs" aria-label="Filter by">
+        <a href="shop.html" data-filter="all">All</a>
+        <a href="shop.html?gender=men" data-filter="men">Men</a>
+        <a href="shop.html?gender=women" data-filter="women">Women</a>
+      </nav>
+      <label class="sort">
+        <span>Sort by</span>
+        <select id="sort">
+          <option value="featured">Featured</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="shop-grid" id="shop-grid"></div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="components.js"></script>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Cart | Zephyr</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="cart-page">
+    <h1>Your Cart</h1>
+
+    <div id="cart-empty" class="empty-state" hidden>
+      <p>Your cart is empty.</p>
+      <a class="btn btn--outline" href="shop.html">Continue shopping</a>
+    </div>
+
+    <div id="cart-content" class="cart" hidden>
+      <ul id="cart-list" class="cart-list"></ul>
+
+      <aside class="summary">
+        <h2>Order summary</h2>
+        <dl id="cart-totals" class="summary__totals"></dl>
+
+        <h2>Delivery details</h2>
+        <form id="checkout-form" class="checkout-form">
+          <label>Full name
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>Phone
+            <input type="tel" name="phone" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" title="10-digit mobile number" required>
+          </label>
+          <label>Address
+            <textarea name="address" rows="2" autocomplete="street-address" required></textarea>
+          </label>
+          <div class="checkout-form__row">
+            <label>City
+              <input type="text" name="city" autocomplete="address-level2" required>
+            </label>
+            <label>Pincode
+              <input type="text" name="pincode" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" title="6-digit pincode" required>
+            </label>
+          </div>
+          <p class="checkout-form__pay">Payment: <strong>Pay on delivery</strong></p>
+          <button type="submit" class="btn btn--primary btn--block">Place order</button>
+        </form>
+      </aside>
+    </div>
+
+    <div id="order-done" class="order-done" hidden></div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="components.js"></script>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zephyr | Find Your Fragrance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="trending" aria-labelledby="trending-title">
+      <h2 id="trending-title">Trending Products</h2>
+      <div class="product-row" id="trending-list"></div>
+    </section>
+
+    <section class="hero">
+      <div class="hero__image" role="img" aria-label="A woman spraying perfume on her wrist"></div>
+      <div class="hero__text">
+        <h1>Find Your Fragrance.</h1>
+        <a class="btn btn--outline" href="shop.html?gender=women">Shop the collection</a>
+      </div>
+    </section>
+
+    <section class="store-finder" id="stores" aria-labelledby="store-title">
+      <h2 id="store-title">Find a Store Near You</h2>
+      <div class="store-finder__panel">
+        <button type="button" class="btn btn--primary" id="use-location">
+          <svg class="icon"><use href="#i-pin"/></svg>
+          Use my current location
+        </button>
+        <form class="pincode-form" id="store-form">
+          <label class="visually-hidden" for="pincode">Pincode</label>
+          <input type="text" id="pincode" name="pincode" placeholder="Enter Pincode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required>
+          <button type="submit" class="btn btn--outline">Search</button>
+        </form>
+      </div>
+      <div id="store-results" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="components.js"></script>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
